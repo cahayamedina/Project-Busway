@@ -44,7 +44,7 @@ flowchart LR
 | [`Data Lokasi Halte.xlsx`](./Data%20Lokasi%20Halte.xlsx) | Dataset Titik | **99 baris** titik pemberhentian (`60 Halte`, `39 Bus Stop`) dengan kolom `Nama Halte`, `Rute`, `Tipe`, `Lokasi`, `Lat`, `Long`, `In`, `Out`, `Transit`. |
 | [`jakarta-simplified-topo.json`](./jakarta-simplified-topo.json) | Dataset Poligon | Peta TopoJSON 5 kota administrasi DKI Jakarta (di luar Kepulauan Seribu) untuk visualisasi batas wilayah. |
 | [`topologi.json`](./topologi.json) | Dataset Poligon | Salinan identik dari TopoJSON batas wilayah DKI Jakarta. |
-| [`Jumlah Penduduk Jakarta 2025.csv`](./Jumlah%20Penduduk%20Jakarta%202025.csv) | Dataset Demografi | Data resmi **BPS Provinsi DKI Jakarta Tahun 2025** (`jakarta.bps.go.id`) per kota administrasi (delimiter `;`). |
+| [`Jumlah Penduduk Jakarta 2025.csv`](./Jumlah%20Penduduk%20Jakarta%202025.csv) | Dataset Demografi | Data resmi [BPS Provinsi DKI Jakarta Tahun 2025](https://jakarta.bps.go.id/id/statistics-table/2/MTI3MCMy/jumlah-penduduk-menurut-kabupaten-kota-di-provinsi-dki-jakarta-html) per kota administrasi (delimiter `;`). |
 | [`Jumlah Penduduk Jakarta 2023.csv`](./Jumlah%20Penduduk%20Jakarta%202023.csv) | Dataset Demografi | Dataset bawaan penduduk tahun 2023 per kota administrasi (delimiter `;`), digunakan sebagai pembanding pertumbuhan **2023 → 2025**. |
 
 <details>
@@ -131,6 +131,8 @@ Menggunakan `AgglomerativeClustering` dengan **`metric="precomputed"`** (matriks
 | **Jakarta Pusat** | 1.049.314 | 1.038.396 | `-10.918` | 🔴 `-1,04%` | 26 | ~39.938 | 13 |
 | **Total (5 Kota)** | **10.643.577** | **10.648.887** | **`+5.310`** | **`+0,05%`** | **99** | **~107.565** | **39** |
 
+*Sumber resmi data penduduk 2025:* [BPS Provinsi DKI Jakarta — Jumlah Penduduk Menurut Kabupaten/Kota di Provinsi DKI Jakarta](https://jakarta.bps.go.id/id/statistics-table/2/MTI3MCMy/jumlah-penduduk-menurut-kabupaten-kota-di-provinsi-dki-jakarta-html) *(Kepulauan Seribu sebesar `29.088` jiwa dengan total provinsi `10.677.975` jiwa tidak dimasukkan karena peta hanya mencakup 5 kota administrasi daratan).*
+
 > [!IMPORTANT]
 > **Insight Demografis & Strategi Bisnis:**
 > 1. **Desentralisasi Hunian ke Pinggiran:** Penduduk bergeser dari pusat (**Jakarta Pusat `-1,04%`** & **Jakarta Selatan `-0,73%`**) ke wilayah penyangga (**Jakarta Barat `+0,69%`**, **Utara `+0,55%`**, **Timur `+0,18%`**).
@@ -142,10 +144,10 @@ Menggunakan `AgglomerativeClustering` dengan **`metric="precomputed"`** (matriks
 ## ⚙️ Panduan Menjalankan Notebook
 
 ### 1. Prasyarat Library
-Pastikan Python (`>= 3.10`) telah terpasang, lalu instal dependensi berikut:
+Pastikan Python (`>= 3.10`) telah terpasang, lalu instal dependensi melalui [`requirements.txt`](./requirements.txt):
 
 ```bash
-pip install pandas numpy openpyxl geopandas shapely scikit-learn matplotlib contextily folium mapclassify jupyter
+pip install -r requirements.txt
 ```
 
 ### 2. Menjalankan Secara Lokal

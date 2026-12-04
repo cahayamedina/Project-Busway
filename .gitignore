@@ -1,0 +1,32 @@
+# Jupyter Notebook checkpoints & temporary files
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Microsoft Office / Excel lock & temporary files
+~$*.xlsx
+~$*.xls
+~$*.csv
+
+# OS & editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Environment variables & local secrets
+.env
+.env.*
