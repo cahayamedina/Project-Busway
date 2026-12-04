@@ -6,6 +6,8 @@
 [![Folium](https://img.shields.io/badge/Folium-1.0.0-77B829?logo=leaflet&logoColor=white)](https://python-visualization.github.io/folium/)
 [![CRS](https://img.shields.io/badge/CRS-EPSG%3A4326-0284C7)](#)
 [![BPS Data](https://img.shields.io/badge/Data%20Penduduk-BPS%202023%20%26%202025-1D4ED8)](#-temuan-utama--perbandingan-penduduk-2023-vs-2025)
+[![nbviewer](https://img.shields.io/badge/Interactive%20Maps-View%20on%20nbviewer-F37626?logo=jupyter&logoColor=white)](https://nbviewer.org/github/cahayamedina/Project-Busway/blob/main/Soal%20Halte%20Busway%20-%20Geospatial%20Data%20Mining.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cahayamedina/Project-Busway/blob/main/Soal%20Halte%20Busway%20-%20Geospatial%20Data%20Mining.ipynb)
 
 Proyek analisis **Geospatial Data Mining** terhadap **99 titik pemberhentian Transjakarta** (60 `Halte` dan 39 `Bus Stop`) di 5 kota administrasi DKI Jakarta. Proyek ini mencakup transformasi geospasial, analisis demografi komparatif (**2023 vs BPS 2025**), pemetaan zona jangkauan ritel minimarket (radius **500 meter**), kalkulasi matriks jarak **Haversine**, serta zonasi wilayah menggunakan **Agglomerative Clustering** (`k = 4` dan `k = 6`).
 
@@ -160,6 +162,12 @@ python -m jupyter execute --inplace "Soal Halte Busway - Geospatial Data Mining.
 > [!NOTE]
 > - Pastikan seluruh file dataset (`.xlsx`, `.csv`, `.json`) berada di folder yang sama dengan file `.ipynb`.
 > - Koneksi internet diperlukan saat menjalankan notebook agar basemap **Esri WorldGrayCanvas** (`contextily`) dan tile **OpenStreetMap** (`Folium`) dapat dimuat. Jika dijalankan offline, peta statis tetap tampil berkat blok `try...except` pada fungsi `add_basemap_safe`.
+>
+> [!TIP]
+> **Cara Melihat Peta Interaktif Folium (`OpenStreetMap`):**  
+> Pratinjau `.ipynb` bawaan GitHub memblokir eksekusi JavaScript demi keamanan sehingga **7 peta interaktif Folium** tidak dirender langsung di halaman GitHub (hanya peta statis `PNG` yang tampil). Untuk melihat dan berinteraksi langsung dengan peta OpenStreetMap (*zoom*, *pan*, klik tooltip, dan *toggle layer*), buka notebook melalui:
+> - **[nbviewer (Pratinjau Interaktif Instan)](https://nbviewer.org/github/cahayamedina/Project-Busway/blob/main/Soal%20Halte%20Busway%20-%20Geospatial%20Data%20Mining.ipynb)** *(tanpa perlu menjalankan kode ulang)*
+> - **[Google Colab](https://colab.research.google.com/github/cahayamedina/Project-Busway/blob/main/Soal%20Halte%20Busway%20-%20Geospatial%20Data%20Mining.ipynb)** atau buka secara lokal di **VS Code / JupyterLab**.
 
 ---
 
